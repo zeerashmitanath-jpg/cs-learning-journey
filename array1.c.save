@@ -1,0 +1,7 @@
+#include<stdio.h>
+int main()
+{
+float price[5];
+printf("Enter price of 3 items:");
+scanf("%f",&price[5]);
+float price
